@@ -68,9 +68,9 @@
     "immutable": "^4.3.4",
     "jsdom": "^22.1.0",
     "tslib": "^2.6.2",
-    "tsup": "^7.2.0",
+    "tsup": "^8.5.1",
     "typescript": "^5.2.2",
-    "vite": "^4.4.9",
+    "vite": "^7.2.6",
     "vite-plugin-svgr": "^4.2.0",
     "vite-tsconfig-paths": "^4.2.0",
     "vitest": "^0.34.4"
